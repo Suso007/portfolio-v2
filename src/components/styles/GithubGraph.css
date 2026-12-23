@@ -126,3 +126,28 @@
         border-radius: var(--radius-md);
     }
 }
+
+/* ── Multiple profiles ── */
+.github-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.github-profile-name {
+    margin-bottom: 16px;
+    font-size: 18px;
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.github-profile-name a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.github-profile-name a:hover {
+    color: var(--teal-700);
+}
